@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hatay Antakya 7/24 Oto Kurtarma | Öz Oto Kurtarma</title>
+<meta name="description" content="Öz Oto Kurtarma Hatay Antakya ve tüm ilçelerde 7/24 oto kurtarma, oto çekici ve yol yardım hizmeti sunar. Hızlı, güvenilir. 0536 300 99 25">
+
+<meta name="keywords" content="Hatay oto kurtarma, Antakya çekici, Hatay yol yardım, öz oto kurtarma">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{background:#0b1220;color:#e5e7eb;scroll-behavior:smooth}
+
+/* HERO */
+.hero{
+min-height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1616423841123-10c6c7f65c5b") center/cover no-repeat;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+.hero h1{font-size:44px;font-weight:700}
+.hero p{margin:12px 0 22px;font-size:18px;opacity:.9}
+
+.btn{
+background:#f59e0b;
+color:#111;
+padding:15px 38px;
+border-radius:10px;
+font-weight:600;
+text-decoration:none;
+transition:.3s;
+}
+.btn:hover{background:#fbbf24;transform:scale(1.05)}
+
+section{padding:80px 20px;max-width:1200px;margin:auto}
+h2{text-align:center;font-size:34px;margin-bottom:40px}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px
+}
+.card{
+background:#020617;
+padding:30px;
+border-radius:16px;
+box-shadow:0 20px 40px rgba(0,0,0,.4);
+transition:.4s;
+}
+.card:hover{transform:translateY(-12px)}
+.card h3{color:#facc15;margin-bottom:10px}
+
+/* SEO TEXT */
+.seo-text{
+max-width:950px;
+margin:auto;
+line-height:1.7;
+text-align:center;
+opacity:.95;
+}
+
+/* MAP */
+.map iframe{
+width:100%;
+height:380px;
+border-radius:16px;
+border:none;
+}
+
+/* FOOTER */
+footer{
+background:#020617;
+padding:35px;
+text-align:center;
+font-size:14px;
+opacity:.9;
+}
+
+/* WHATSAPP */
+#whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:62px;
+height:62px;
+background:#25d366;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+color:#fff;
+text-decoration:none;
+box-shadow:0 12px 30px rgba(0,0,0,.5);
+cursor:grab;
+z-index:999;
+}
+
+/* LOADER */
+#loader{
+position:fixed;
+inset:0;
+background:#020617;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:9999;
+}
+.spinner{
+width:60px;height:60px;
+border:6px solid #334155;
+border-top:6px solid #facc15;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader"><div class="spinner"></div></div>
+
+<!-- HERO -->
+<section class="hero" id="anasayfa">
+<h1>Hatay Antakya 7/24 Oto Kurtarma</h1>
+<p>Yolda kaldığınızda tek telefon yeterli</p>
+<a href="tel:+905363009925" class="btn">HEMEN ARA</a>
+</section>
+
+<!-- SERVICES -->
+<section id="hizmetler">
+<h2>Hizmetlerimiz</h2>
+<div class="services">
+<div class="card"><h3>🚗 Oto Kurtarma</h3><p>Kaza ve arıza durumlarında hızlı ve güvenli çekici.</p></div>
+<div class="card"><h3>🔧 Yol Yardım</h3><p>Akü takviyesi, lastik değişimi, yerinde destek.</p></div>
+<div class="card"><h3>🏍️ Motosiklet Taşıma</h3><p>Özel ekipmanla güvenli motosiklet taşıma.</p></div>
+<div class="card"><h3>🕒 7/24 Hizmet</h3><p>Gece gündüz, tatil fark etmez.</p></div>
+</div>
+</section>
+
+<!-- SEO -->
+<section>
+<h2>Hatay Genelinde Hizmet</h2>
+<p class="seo-text">
+Öz Oto Kurtarma olarak Antakya, İskenderun, Defne, Arsuz, Samandağ, Kırıkhan,
+Reyhanlı, Dörtyol, Erzin, Payas, Belen, Hassa, Kumlu, Altınözü ve Yayladağı
+ilçelerinde 7/24 oto kurtarma ve yol yardım hizmeti sunuyoruz.
+</p>
+</section>
+
+<!-- MAP -->
+<section class="map" id="iletisim">
+<h2>İletişim & Konum</h2>
+<iframe src="https://www.google.com/maps?q=Antakya%20Hatay&output=embed"></iframe>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p><strong>Öz Oto Kurtarma</strong></p>
+<p>Hatay Antakya | 7/24 Acil Yol Yardım</p>
+<p>📞 0536 300 99 25</p>
+<p>© 2026 Tüm Hakları Saklıdır</p>
+</footer>
+
+<!-- WHATSAPP -->
+<a id="whatsapp" href="https://wa.me/905363009925" target="_blank">💬</a>
+
+<script>
+// Loader
+window.addEventListener("load",()=>{
+document.getElementById("loader").style.display="none";
+});
+
+// WhatsApp sürükleme
+const wa=document.getElementById("whatsapp");
+let down=false,ox,oy;
+wa.onmousedown=e=>{down=true;ox=e.offsetX;oy=e.offsetY;};
+document.onmousemove=e=>{
+if(!down)return;
+wa.style.left=e.pageX-ox+"px";
+wa.style.top=e.pageY-oy+"px";
+wa.style.right="auto";wa.style.bottom="auto";
+};
+document.onmouseup=()=>down=false;
+</script>
+
+</body>
+</html>
